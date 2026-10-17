@@ -1,5 +1,7 @@
 Find Vuln SQL
 
+![demo](docs/demo.gif)
+
 Updated October 2025
 
 Replaces a line of code in TARGET_URL
