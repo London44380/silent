@@ -1,0 +1,21 @@
+[38;5;40m[1m ____  ___ _     _____ _   _ _____[0m
+[38;5;46m[1m/ ___||_ _| |   | ____| \ | |_   _|[0m
+[38;5;22m[1m\___ \ | || |   |  _| |  \| | | |[0m
+[38;5;46m[1m ___) || || |___| |___| |\  | | |[0m
+[38;5;40m[1m|____/|___|_____|_____|_| \_| |_|[0m
+[38;5;245m      automatic-crawl error/time-based SQLi hunter  ·  authorized use only[0m
+
+[38;5;245mAuthorized use only — scan only sites you own or have permission to test.[0m
+
+[38;5;245mCrawling http://127.0.0.1:18820/ — depth 1, max 25 pages, 0.15s delay between page fetches[0m
+
+  [38;5;46mpage[0m  http://127.0.0.1:18820/
+  [38;5;46mpage[0m  http://127.0.0.1:18820/product?id=1
+  [38;5;46mpage[0m  http://127.0.0.1:18820/category?id=1
+
+[38;5;245mTesting 10 parameter(s) (4 workers)…[0m
+
+  [38;5;196m[1mERROR [0m param [1mid[0m on http://127.0.0.1:18820/product
+         DBMS error appeared (you have an error in your sql syntax) with payload "'"
+
+[1m1 finding(s)[0m. Heuristic: confirm each one by hand (SQLSCAN can go further: union/boolean/stacked, extraction).
