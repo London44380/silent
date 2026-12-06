@@ -63,7 +63,14 @@ def parse(text):
     put(text[pos:])
     if cur:
         lines.append(cur)
-    return lines
+    wrapped = []
+    for ln in lines:
+        if not ln:
+            wrapped.append(ln)
+            continue
+        for i in range(0, len(ln), COLS):
+            wrapped.append(ln[i:i + COLS])
+    return wrapped
 
 
 def render(lines, cursor=True):

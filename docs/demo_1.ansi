@@ -17,5 +17,6 @@
 
   [38;5;196m[1mERROR [0m param [1mid[0m on http://127.0.0.1:18820/product
          DBMS error appeared (you have an error in your sql syntax) with payload "'"
+         [38;5;51m-> confirm + extract:[0m python3 /home/london/forgejo-tools/SQLSCAN/sqlscan.py 'http://127.0.0.1:18820/product?id=1' --dump
 
 [1m1 finding(s)[0m. Heuristic: confirm each one by hand (SQLSCAN can go further: union/boolean/stacked, extraction).
