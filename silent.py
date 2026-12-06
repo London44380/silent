@@ -31,6 +31,7 @@ from __future__ import annotations
 import argparse
 import http.client
 import re
+import shlex
 import shutil
 import ssl
 import sys
@@ -340,8 +341,8 @@ def report(results, forms_post):
         print(f"  {col}{C.BOLD}{r['kind'].upper():<6}{C.RESET} param {C.BOLD}{clean(r['param'])}{C.RESET} "
               f"on {clean(r['url'].split('?')[0])}\n"
               f"         {r['detail']}")
-        target = with_param(r["url"], r["param"], "1")
-        cmd = f"python3 {sqlscan or 'sqlscan.py'} {target!r} --dump"
+        target = clean(with_param(r["url"], r["param"], "1"))
+        cmd = f"python3 {shlex.quote(sqlscan or 'sqlscan.py')} {shlex.quote(target)} --dump"
         print(f"         {C.CYAN}-> confirm + extract:{C.RESET} {cmd}")
     if forms_post:
         print(f"\n  {C.GREY}{forms_post} POST form(s) found and NOT tested (Silent is GET-only).{C.RESET}")
