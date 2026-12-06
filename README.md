@@ -37,6 +37,11 @@ parameter, use
 specific URL — Silent's only job is finding the parameter in the first
 place, across a whole site, automatically.
 
+Every finding prints the matching `sqlscan.py <url> --dump` command, ready
+to copy-paste (auto-detected next to this script, under a sibling `SQLSCAN`
+folder, or on your `PATH`), so going from "found" to "confirm + extract" is
+one copy away instead of rebuilding the URL by hand.
+
 Findings are heuristics: confirm each one by hand before reporting it.
 
 ## Requirements
